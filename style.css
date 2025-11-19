@@ -1,13 +1,17 @@
 body {
-    font-family: sans-serif;
+    font-family: 'Arial', sans-serif;
     margin: 0;
     padding: 0;
+    background-color: #1a1a2e; /* Dark background */
+    color: #e0e0e0; /* Light text */
+    line-height: 1.6;
 }
 
 header {
-    background-color: #333;
+    background-color: #16213e; /* Slightly lighter dark for header */
     color: white;
-    padding: 1rem;
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
 nav ul {
@@ -19,30 +23,94 @@ nav ul {
 }
 
 nav li {
-    margin: 0 1rem;
+    margin: 0 1.5rem;
 }
 
 nav a {
-    color: white;
+    color: #00bcd4; /* Light blue accent */
     text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #80deea; /* Lighter blue on hover */
 }
 
 section {
-    padding: 2rem;
+    padding: 4rem 2rem;
     text-align: center;
+    border-bottom: 1px solid #2c2c4a; /* Subtle separator */
 }
 
-#home {
-    background-color: #f4f4f4;
+section:last-of-type {
+    border-bottom: none;
 }
 
-.project {
+h1, h2, h3 {
+    color: #00bcd4; /* Light blue accent for headings */
     margin-bottom: 1rem;
 }
 
+#home {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+}
+
+#home h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+#home p {
+    font-size: 1.5rem;
+    color: #b0b0b0;
+}
+
+.project {
+    background-color: #16213e;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 700px;
+    text-align: left;
+}
+
+.project h3 {
+    color: #00bcd4;
+    margin-top: 0;
+}
+
 footer {
-    background-color: #333;
-    color: white;
+    background-color: #16213e;
+    color: #b0b0b0;
     text-align: center;
-    padding: 1rem;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        margin: 0.5rem 0;
+    }
+
+    #home h1 {
+        font-size: 2.5rem;
+    }
+
+    #home p {
+        font-size: 1.2rem;
+    }
+
+    section {
+        padding: 3rem 1rem;
+    }
 }
